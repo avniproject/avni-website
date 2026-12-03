@@ -195,3 +195,7 @@ People whose names most of us will never know. Yet whose work quietly shapes the
 There are some journeys that add information. And then there are journeys that quietly change how you see the world.
 
 For me, Anuppur was the latter.
+
+---
+
+*A few days later, I travelled to Mainpat to visit Sangwari. I wrote about that visit in [Building Hope, One Small System at a Time](/blog/2026-07-08-building-hope-one-small-system-at-a-time/).*
