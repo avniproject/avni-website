@@ -22,6 +22,8 @@ That gave me an opportunity to spend less time explaining our technology and mor
 
 As I listened to government officials, philanthropists, NGO leaders and implementation partners, I found myself reflecting on our seven-year journey with ATECF and how much it has taught us.
 
+![Arjun sharing reflections at Jal Chaupal 2026](/img/2026-11-17-start-small-think-scale/arjun-speaking@2x.jpg)
+
 ---
 
 ## An unexpected beginning
@@ -128,8 +130,6 @@ These were encouraging moments for us. More importantly, they reflect how ATECF'
 
 To me, that is another way philanthropy can act as a catalyst — not just by helping a programme grow, but by strengthening the wider ecosystem that makes such programmes possible.
 
-![Before, during and after: photographs field teams capture in Avni at each stage of the work](/img/2026-11-17-start-small-think-scale/before-during-after@2x.jpg)
-
 ---
 
 ## Technology must go beyond dashboards
@@ -206,7 +206,12 @@ We went there as a technology partner. I came back reflecting on how programmes 
 
 The recognition Samanvay received from ATECF for its steadfast technical support was particularly special. It represented seven years of collaboration, challenges, learning and continuous improvement.
 
-![A rejuvenated waterbody, before and after](/img/2026-11-17-start-small-think-scale/waterbody-before-after@2x.jpg)
+<div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px;">
+  <img src="/img/2026-11-17-start-small-think-scale/receiving-recognition.jpg" alt="Arjun, Anjali and Vinay receiving ATECF's recognition for Samanvay at Jal Chaupal 2026" style="width: 100%;">
+  <img src="/img/2026-11-17-start-small-think-scale/before-during-after.jpg" alt="Before, during and after: a waterbody desilted under the RWB programme" style="width: 100%;">
+</div>
+
+*Receiving ATECF's recognition at Jal Chaupal 2026, and a waterbody before, during and after desilting*
 
 It also made me think about the many people who have shaped this journey.
 
