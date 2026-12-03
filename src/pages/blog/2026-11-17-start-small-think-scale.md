@@ -34,6 +34,8 @@ He wanted to know whether OpenCHS, as Avni was then known, could be used to moni
 
 At that time, OpenCHS was designed primarily for community healthcare. Tracking waterbodies, excavation machinery, silt removal, and farmers benefiting from the work was quite a different proposition!
 
+![Excavators and farmers' tractors carting silt from a waterbody: the kind of work OpenCHS was first adapted to track](/img/2026-11-17-start-small-think-scale/desilting-machinery@2x.jpg)
+
 I thought it was an interesting challenge.
 
 When I returned to Bangalore, I discussed it with my co-founders, Vivek and Vinay. There was some understandable hesitation. We would be adapting a platform built for healthcare to an entirely different domain, and the timelines were tight.
@@ -75,6 +77,8 @@ But the decision to extend the underlying platform, rather than build a standalo
 Over the years, the technology continued to evolve alongside the programme.
 
 During Jal Chaupal, <a href="https://indiaspora.org/philanthropy_leaders/amit-and-archana-chandra/" target="_blank" rel="noopener noreferrer">Amit Chandra</a> described how the RWB model itself had evolved across geographies. An approach developed around fertile silt needed to be adapted in Rajasthan, where the characteristics of the silt were different. Local governments, implementation partners and local knowledge helped shape those adaptations.
+
+![Amit Chandra moderating "The State of Water: Three States, Three Journeys" at Jal Chaupal 2026](/img/2026-10-01-jal-chaupal-2026/panel-discussion@2x.jpg)
 
 It was a reminder that **scaling is not simply about replicating the same solution everywhere**. You need to start somewhere, learn from implementation and keep adapting — while making choices that allow the solution to grow.
 
@@ -123,6 +127,8 @@ ATECF has consistently retained the identities of the open-source products it us
 These were encouraging moments for us. More importantly, they reflect how ATECF's investments have helped strengthen the visibility and credibility of solutions that can serve many other organisations.
 
 To me, that is another way philanthropy can act as a catalyst — not just by helping a programme grow, but by strengthening the wider ecosystem that makes such programmes possible.
+
+![Before, during and after: photographs field teams capture in Avni at each stage of the work](/img/2026-11-17-start-small-think-scale/before-during-after@2x.jpg)
 
 ---
 
@@ -199,6 +205,8 @@ Jal Chaupal was a reminder of how much we can learn by looking beyond our immedi
 We went there as a technology partner. I came back reflecting on how programmes scale, how partnerships evolve, how institutions sustain change, and how technology can play a more meaningful role in all of this.
 
 The recognition Samanvay received from ATECF for its steadfast technical support was particularly special. It represented seven years of collaboration, challenges, learning and continuous improvement.
+
+![A rejuvenated waterbody, before and after](/img/2026-11-17-start-small-think-scale/waterbody-before-after@2x.jpg)
 
 It also made me think about the many people who have shaped this journey.
 
