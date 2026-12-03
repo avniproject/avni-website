@@ -56,7 +56,7 @@ To support the project, we introduced capabilities for managing entities other t
 
 We realised that many of the needs we were solving for in healthcare were common to other community programmes too: configurable forms, an offline mobile application that works in local languages, longitudinal tracking, and tools that are easy for frontline workers to use.
 
-> Why should different sectors need entirely separate software platforms to solve such similar problems?
+*Why should different sectors need entirely separate software platforms to solve such similar problems?*
 
 The desilting project was the trigger that made us seriously rethink OpenCHS's future. In fact, <a href="https://medium.com/samanvay/openchs-how-it-came-to-be-fb69f4b5e2ed" target="_blank" rel="noopener noreferrer">Vivek wrote about this dilemma back in February 2019</a>. We were already wondering what to do about the name Open Community Health System, which no longer described what we wanted to build!
 
@@ -106,7 +106,7 @@ This has been our approach to building Avni over the years: use real implementat
 
 For me, that is one of the most powerful possibilities of open-source technology.
 
-> An investment made to solve one organisation's problem can also create value for many others.
+*An investment made to solve one organisation's problem can also create value for many others.*
 
 ---
 
