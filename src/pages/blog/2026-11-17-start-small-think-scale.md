@@ -22,7 +22,7 @@ That gave me an opportunity to spend less time explaining our technology and mor
 
 As I listened to government officials, philanthropists, NGO leaders and implementation partners, I found myself reflecting on our seven-year journey with ATECF and how much it has taught us.
 
-![Arjun sharing reflections at Jal Chaupal 2026](/img/2026-11-17-start-small-think-scale/arjun-speaking@2x.jpg)
+![Sharing reflections at Jal Chaupal 2026](/img/2026-11-17-start-small-think-scale/arjun-speaking@2x.jpg)
 
 ---
 
@@ -152,6 +152,11 @@ We have increasingly been thinking of Avni not merely as a data collection tool 
 
 The conversation also challenged us to think about additional capabilities that could make the platform more useful for both government programmes and NGOs.
 
+<div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px;">
+  <img src="/img/2026-11-17-start-small-think-scale/before-during-after.jpg" alt="Before, during and after desilting" style="width: 100%;">
+  <img src="/img/2026-11-17-start-small-think-scale/waterbody-before-after.jpg" alt="A waterbody before and after rejuvenation" style="width: 100%;">
+</div>
+
 ---
 
 ## Technology adoption is a journey, not a procurement
@@ -168,7 +173,7 @@ I was struck by how deeply data is embedded in the way its team thinks about the
 
 A good technology platform can make reliable information available. But it takes leadership, organisational practices and sustained effort to build a culture in which people actually use that information.
 
-> Technology adoption and data-driven decision-making need to grow together.
+*Technology adoption and data-driven decision-making need to grow together.*
 
 ---
 
@@ -190,7 +195,7 @@ We have spent years building a platform that NGOs can use to strengthen their pr
 
 They should be able to influence its direction, contribute improvements, share their experiences and help other organisations adopt it.
 
-> Open-source software provides an important foundation for this. But making source code available is not the same as building a community that feels ownership of the product.
+Open-source software provides an important foundation for this. But making source code available is not the same as building a community that feels ownership of the product.
 
 That requires deliberate effort, collaboration and trust.
 
@@ -206,12 +211,7 @@ We went there as a technology partner. I came back reflecting on how programmes 
 
 The recognition Samanvay received from ATECF for its steadfast technical support was particularly special. It represented seven years of collaboration, challenges, learning and continuous improvement.
 
-<div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px;">
-  <img src="/img/2026-11-17-start-small-think-scale/receiving-recognition.jpg" alt="Arjun, Anjali and Vinay receiving ATECF's recognition for Samanvay at Jal Chaupal 2026" style="width: 100%;">
-  <img src="/img/2026-11-17-start-small-think-scale/before-during-after.jpg" alt="Before, during and after: a waterbody desilted under the RWB programme" style="width: 100%;">
-</div>
-
-*Receiving ATECF's recognition at Jal Chaupal 2026, and a waterbody before, during and after desilting*
+![With Anjali and Vinay, receiving ATECF's recognition for Samanvay at Jal Chaupal 2026](/img/2026-11-17-start-small-think-scale/receiving-recognition@2x.jpg)
 
 It also made me think about the many people who have shaped this journey.
 
