@@ -173,9 +173,7 @@ I was struck by how deeply data is embedded in the way its team thinks about the
 
 A good technology platform can make reliable information available. But it takes leadership, organisational practices and sustained effort to build a culture in which people actually use that information.
 
-<div style="background-color: #f9f9f9; border-left: 4px solid #007acc; padding: 20px 24px; margin: 24px 0; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
-<p style="margin: 0; font-size: 1.15em; line-height: 1.8; font-weight: 600;">Technology adoption and data-driven decision-making need to grow together.</p>
-</div>
+*Technology adoption and data-driven decision-making need to grow together.*
 
 ---
 
