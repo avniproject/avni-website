@@ -46,21 +46,14 @@ How each filter behaves is explained in [Program and Enrolment Filters in Search
 
 ---
 
-## Avni Autopilot is more careful
-
-<div style="padding: 40px; margin-bottom: 20px; background: #ffffff;">
-    <ul style="line-height: 1.8;">
-        <li>It checks every rule it writes before handing it over.</li>
-        <li>When it isn't sure which field you mean, it asks you instead of guessing.</li>
-        <li>If it can't build what you asked for, it says so clearly, and that work can't be uploaded to your organisation by mistake.</li>
-    </ul>
-</div>
-
----
-
 ## Minor enhancements
 
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 20px;">
+
+<div style="padding: 20px; border: 1px solid #e5e7eb; border-radius: 8px;">
+<p style="font-weight: 700; margin: 0 0 8px 0;">Avni Autopilot is more careful</p>
+<p style="margin: 0; line-height: 1.7; color: #374151; font-size: 14px;">It checks every rule it writes before handing it over, and when it isn't sure which field you mean, it asks instead of guessing. If it can't build what you asked for, it says so clearly, and that work can't be uploaded to your organisation by mistake.</p>
+</div>
 
 <div style="padding: 20px; border: 1px solid #e5e7eb; border-radius: 8px;">
 <p style="font-weight: 700; margin: 0 0 8px 0;">Search in App Designer</p>
