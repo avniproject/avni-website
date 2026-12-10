@@ -14,6 +14,8 @@ tags:
 - Case Study
 ---
 
+*How KhelMel's coaches in Chhattisgarh, and partner NGOs in Assam and Bihar, use Avni, a field data app, to notice who is slipping away and to follow up in time.*
+
 On a weekday evening in Raigarh, Chhattisgarh, a coach opens her phone after a session. The app shows a child who has missed the last three sessions. The next morning, she is at the child's door, talking with the family.
 
 ![Kho-kho games on KhelMel's grounds in Raigarh, outside the government primary school in Krishnapur (left) and during a boys' match (right)](/img/2026-12-10-khelmel-child-follow-up/kho-kho-games@2x.jpg)
