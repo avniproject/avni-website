@@ -16,10 +16,7 @@ tags:
 
 On a weekday evening in Raigarh, Chhattisgarh, a coach opens her phone after a session. The app shows a child who has missed the last three sessions. The next morning, she is at the child's door, talking with the family.
 
-<div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin: 24px 0;">
-  <img src="/img/2026-12-10-khelmel-child-follow-up/kho-kho-krishnapur-school.jpg" alt="A kho-kho game on the ground outside the government primary school in Krishnapur" style="width: 100%;">
-  <img src="/img/2026-12-10-khelmel-child-follow-up/kho-kho-boys-match.jpg" alt="Boys in KhelMel jerseys and bibs during a kho-kho game" style="width: 100%;">
-</div>
+![Kho-kho games on KhelMel's grounds in Raigarh, outside the government primary school in Krishnapur (left) and during a boys' match (right)](/img/2026-12-10-khelmel-child-follow-up/kho-kho-games@2x.jpg)
 
 Earlier, children, especially boys, would come home late, miss school, and parents worried about them falling into bad company. Today, they look forward to playing, come home on time, and stay engaged in something positive.
 
