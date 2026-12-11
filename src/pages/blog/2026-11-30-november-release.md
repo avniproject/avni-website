@@ -33,7 +33,13 @@ How each filter behaves is explained in [Program and Enrolment Filters in Search
 
 ## Dashboards you can act on, not just look at
 
-<div style="padding: 40px; margin-bottom: 20px; background: #ffffff;">
+<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center; padding: 40px; margin-bottom: 20px; background: #ffffff;">
+    <div style="flex: 1; min-width: 250px;">
+        <img src="/img/2026-11-30-november-release/tap-name-opens-record.gif"
+             alt="A class register on a dashboard card: searching for a student below 75% attendance, tapping her name, and her profile opening"
+             style="max-height: 420px; width: auto; margin: 0 auto; display: block; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+    </div>
+    <div style="flex: 1; min-width: 250px;">
     <p style="font-size: 14px; color: #0066cc; font-weight: 600; margin: 0 0 8px 0;">Approve, open and move between dashboards from the cards themselves</p>
     <ul style="line-height: 1.8;">
         <li><strong>Approve or reject from a card.</strong> A card built on a custom query can now show <strong>Approve</strong> and <strong>Reject</strong> buttons, next to <em>View subject profile</em> and <em>Do visit</em>.</li>
@@ -42,6 +48,7 @@ How each filter behaves is explained in [Program and Enrolment Filters in Search
         <li><strong>One less step for field workers.</strong> An administrator can preset the Subject Type filter on a dashboard, so field workers don't have to choose it every time. (<a href="https://github.com/avniproject/avni-product/issues/1916" target="_blank" style="color: #0066cc; font-weight: 500;">View technical details</a>)</li>
     </ul>
     <p style="margin: 12px 0; line-height: 1.8;">An administrator sets these up in the card editor. See <a href="https://avni.readme.io/docs/offline-reports" target="_blank" style="color: #0066cc; font-weight: 500;">Offline Report Cards and Custom Dashboards</a> in the Avni docs.</p>
+    </div>
 </div>
 
 ---
