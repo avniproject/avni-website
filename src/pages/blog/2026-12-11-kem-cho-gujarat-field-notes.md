@@ -3,8 +3,9 @@ templateKey: blog-post
 title: "Kem cho, Gujarat: I finally met the people behind the forms"
 date: 2026-12-11T10:00:00.000Z
 author: Siddharth Harsh Raj
+authorlink: https://www.linkedin.com/in/siddharthharshraj/
 description: >
-  Field notes from South Gujarat: five days with Gram Seva Trust, Atul Foundation and SEWA Rural, moving phones to SQLite and learning what never makes it into a ticket.
+  Five days, four places and too many cups of chai. I’m writing this from a guest-house room in Gumandev with the window open.
 featuredpost: false
 featuredimage: /img/2026-12-11-kem-cho-gujarat-field-notes/og-card.jpg
 tags:
@@ -13,19 +14,17 @@ tags:
   - Social Impact
 ---
 
-*Five days, four places and too many cups of chai. I’m writing this from a guest-house room in Gumandev with the window open.*
+<div class="post-longread">
 
-**Surat** → **Kharel** → **Dang** → **Umarsadi** → **Atul** → **Jhagadia**
+<figure class="post-map"><img src="/img/2026-12-11-kem-cho-gujarat-field-notes/route-map.svg" alt="Route map of the trip in south Gujarat: Surat, Kharel, Dang, Umarsadi, Atul and Jhagadia" width="1000" height="560"><figcaption>Five days, six stops: Surat, Kharel, Dang, Umarsadi, Atul and Jhagadia.</figcaption></figure>
 
 The flight from Bengaluru dropped me in Surat on a Sunday afternoon. For months I had worked with these organisations through a laptop. I knew their user IDs, their sync errors, the names in their rule files. I did not know their roads, their food or their faces.
 
 That was the whole point of coming.
 
----
+<p class="post-kicker">7 December · Kharel, Navsari</p>
 
 ## Gram Seva Trust, where the car slows down on its own
-
-*7 December · Kharel, Navsari*
 
 Kharel is quiet in a way cities forget. Mango and chikoo orchards on both sides of the road, cows that take their own time, and a campus where everyone seems to know everyone’s grandmother.
 
@@ -41,9 +40,9 @@ And one “missing visit” turned out to be a habit. Workers were filling the n
 
 Then I sat with Ashwin Shah ji and Sharmistha Patil to talk about where Avni is going, and about AI. Not the hype version. The version where a health worker in a village with one bar of signal gets a little less paperwork and a little more time with the patient.
 
-## Up into the forests of Dang
+<p class="post-kicker">8 December · Dang</p>
 
-*8 December · Dang*
+## Up into the forests of Dang
 
 The road climbed, and Gujarat changed colour. Teak forests, red soil, hills folding into each other, small villages appearing and disappearing between the trees. Dang is home mostly to Adivasi communities, and you feel it in the language, the songs and the way people welcome you before they ask anything else.
 
@@ -53,9 +52,9 @@ I sat with the field workers who carried Avni from house to house, and they show
 
 ![Gram Seva Trust’s centre in Dang. Red soil, tall trees and nobody in a hurry.](/img/2026-12-11-kem-cho-gujarat-field-notes/dang-centre@2x.jpg)
 
-## Two tiny babies and a very big sea
+<p class="post-kicker">9 December · Umarsadi Machhiwad, Valsad</p>
 
-*9 December · Umarsadi Machhiwad, Valsad*
+## Two tiny babies and a very big sea
 
 Early morning, the Atul Foundation team took me to Umarsadi Machhiwad, a fishing village on the coast, for a postnatal check of twin babies. Two small bundles, a tired and smiling mother, a health worker weighing each baby with complete calm.
 
@@ -79,9 +78,9 @@ Later I met the CSR managers and walked them through what’s new in Avni, where
 
 ![Going through the dashboards with the Atul Foundation team.](/img/2026-12-11-kem-cho-gujarat-field-notes/atul-dashboards.jpg)
 
-## SEWA Rural, a hospital that runs on trust
+<p class="post-kicker">10 December · Valsad → Ankleshwar → Jhagadia</p>
 
-*10 December · Valsad → Ankleshwar → Jhagadia*
+## SEWA Rural, a hospital that runs on trust
 
 On the morning of the 10th I took the train from Valsad to Ankleshwar. Window seat, chai in a paper cup, fields running past. Then a short drive to SEWA Rural’s campus at Gumandev, where I’m staying now.
 
@@ -99,11 +98,9 @@ What moved me most is simple. The founders, the trustees and the doctors all liv
 
 Back at the office I sat with the field workers, the supervisors and Dr. Shobha ma’am to talk about the adolescent health programme. We changed how it works in Avni only a few weeks ago. Hearing from the people who use it in schools and villages, what got easier and what still needs work, was the review that mattered most.
 
----
+<p class="post-kicker">Looking back</p>
 
 ## What the visits showed me
-
-*Looking back*
 
 Almost none of what I learned this week was in a ticket. People don’t report the things they’ve learned to work around. Those only show up when you’re sitting next to them.
 
@@ -113,8 +110,6 @@ At SEWA Rural, children were being referred to the hospital, but whether they re
 
 > The most useful bug reports are never written down.
 
----
-
-The trip isn’t over yet, so neither is this story. More soon.
-
 For now, **aavjo**, and thank you to everyone who opened their door, their office and their kitchen to me.
+
+</div>

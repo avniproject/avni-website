@@ -14,6 +14,7 @@ export const BlogPostTemplate = ({
                                      tags,
                                      title,
                                      author = 'The Avni Team',
+                                     authorLink,
                                      date,
                                      helmet,
                                      twitterHandle,
@@ -32,7 +33,7 @@ export const BlogPostTemplate = ({
                             {title}
                         </h1>
                         <p className="subtitle is-6">
-                            {date} by {author}
+                            {date} by {authorLink ? <a href={authorLink} target="_blank" rel="noopener noreferrer">{author}</a> : author}
                         </p>
                         <p style={{fontStyle: 'italic'}}>{description}</p>
                         <PostContent content={content}/>
@@ -72,6 +73,7 @@ BlogPostTemplate.propTypes = {
     description: PropTypes.string,
     title: PropTypes.string,
     author: PropTypes.string,
+    authorLink: PropTypes.string,
     date: PropTypes.string,
     helmet: PropTypes.object,
     twitterHandle: PropTypes.string,
@@ -83,7 +85,7 @@ const BlogPost = ({data}) => {
     const {
         post: {
             html,
-            frontmatter: {title, tags, author, date, description},
+            frontmatter: {title, tags, author, authorlink, date, description},
             fields: {slug},
         },
         site: {
@@ -109,6 +111,7 @@ const BlogPost = ({data}) => {
                 tags={tags}
                 title={title}
                 author={author}
+                authorLink={authorlink}
                 date={date}
                 twitterHandle={twitterHandle}
                 siteUrl={siteUrl}
@@ -141,6 +144,7 @@ export const pageQuery = graphql`
         date(formatString: "MMMM DD, YYYY")
         title
         author
+        authorlink
         description
         tags
         image: featuredimage {
