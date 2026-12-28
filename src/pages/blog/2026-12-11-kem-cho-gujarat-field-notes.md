@@ -6,7 +6,7 @@ author: Siddharth Harsh Raj
 description: >
   Field notes from South Gujarat: five days with Gram Seva Trust, Atul Foundation and SEWA Rural, moving phones to SQLite and learning what never makes it into a ticket.
 featuredpost: false
-featuredimage: /img/2026-12-11-kem-cho-gujarat-field-notes/umarsadi-shore.jpg
+featuredimage: /img/2026-12-11-kem-cho-gujarat-field-notes/og-card.jpg
 tags:
   - Field Visit
   - Public Health
